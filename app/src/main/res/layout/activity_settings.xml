@@ -1,121 +1,136 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:background="@drawable/main_bg"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@drawable/main_bg">
+
     <LinearLayout
-        android:orientation="vertical"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
         <LinearLayout
-            android:layout_margin="20px"
-            android:focusable="false"
             android:layout_width="match_parent"
-            android:layout_height="100px">
+            android:layout_height="100px"
+            android:layout_margin="20px"
+            android:focusable="false">
+
             <TextView
-                android:textColor="#FFFFFF"
-                android:text="本机IP地址"
-                android:gravity="center"
                 android:layout_width="200px"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="本机IP地址"
+                android:textColor="#FFFFFF" />
+
             <TextView
-                android:textColor="#000000"
-                android:gravity="center_vertical"
-                android:enabled="false"
-                android:background="#FFFFFF"
                 android:id="@+id/ipaddress"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
-        </LinearLayout>
-        <LinearLayout
-            android:focusable="false"
-            android:layout_margin="20px"
-            android:layout_width="match_parent"
-            android:layout_height="100px">
-            <TextView
-                android:textColor="#FFFFFF"
-                android:text="本机MAC地址"
-                android:gravity="center"
-                android:layout_width="200px"
-                android:layout_height="match_parent" />
-            <TextView
-                android:textColor="#000000"
-                android:gravity="center_vertical"
-                android:enabled="false"
+                android:layout_height="match_parent"
                 android:background="#FFFFFF"
+                android:enabled="false"
+                android:gravity="center_vertical"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100px"
+            android:layout_margin="20px"
+            android:focusable="false">
+
+            <TextView
+                android:layout_width="200px"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="本机MAC地址"
+                android:textColor="#FFFFFF" />
+
+            <TextView
                 android:id="@+id/macddress"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent"
+                android:background="#FFFFFF"
+                android:enabled="false"
+                android:gravity="center_vertical"
+                android:textColor="#000000" />
         </LinearLayout>
+
         <LinearLayout
-            android:layout_margin="20px"
             android:layout_width="match_parent"
-            android:layout_height="100px">
+            android:layout_height="100px"
+            android:layout_margin="20px">
+
             <TextView
-                android:textColor="#FFFFFF"
-                android:text="服务器IP地址"
-                android:gravity="center"
                 android:layout_width="200px"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="服务器IP地址"
+                android:textColor="#FFFFFF" />
+
             <EditText
-                android:imeOptions="actionDone"
-                android:focusable="true"
-                android:background="@drawable/edit_selector"
                 android:id="@+id/serverip"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_margin="20px"
-            android:layout_width="match_parent"
-            android:layout_height="100px">
-            <TextView
-                android:textColor="#FFFFFF"
-                android:text="端口"
-                android:gravity="center"
-                android:layout_width="200px"
-                android:layout_height="match_parent" />
-            <EditText
-                android:imeOptions="actionDone"
-                android:inputType="number"
-                android:focusable="true"
+                android:layout_height="match_parent"
                 android:background="@drawable/edit_selector"
+                android:focusable="true"
+                android:imeOptions="actionDone" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100px"
+            android:layout_margin="20px">
+
+            <TextView
+                android:layout_width="200px"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="端口"
+                android:textColor="#FFFFFF" />
+
+            <EditText
                 android:id="@+id/serverport"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent"
+                android:background="@drawable/edit_selector"
+                android:focusable="true"
+                android:imeOptions="actionDone"
+                android:inputType="number" />
         </LinearLayout>
     </LinearLayout>
+
     <LinearLayout
-        android:layout_alignParentBottom="true"
-        android:orientation="vertical"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical">
+
         <Button
-            android:background="@drawable/button_selector"
-            android:textColor="#FFFFFF"
             android:id="@+id/tvsettings"
+            android:layout_width="match_parent"
+            android:layout_height="100px"
+            android:background="@drawable/button_selector"
             android:text="TV系统设置"
-            android:layout_width="match_parent"
-            android:layout_height="100px" />
+            android:textColor="#FFFFFF" />
 
         <Button
-            android:visibility="gone"
-            android:layout_marginTop="10px"
-            android:background="@drawable/button_selector"
-            android:textColor="#FFFFFF"
             android:id="@+id/log"
-            android:text="音量"
             android:layout_width="match_parent"
-            android:layout_height="100px" />
-
-        <Button
+            android:layout_height="100px"
             android:layout_marginTop="10px"
             android:background="@drawable/button_selector"
+            android:text="音量"
             android:textColor="#FFFFFF"
+            android:visibility="gone" />
+
+        <Button
             android:id="@+id/confirm"
-            android:text="保存"
             android:layout_width="match_parent"
-            android:layout_height="100px" />
+            android:layout_height="100px"
+            android:layout_marginTop="10px"
+            android:background="@drawable/button_selector"
+            android:text="保存"
+            android:textColor="#FFFFFF" />
     </LinearLayout>
 
 

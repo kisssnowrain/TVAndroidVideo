@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="240px"
+            android:layout_height="100px"
+            android:background="@drawable/bg_radius_downright_right"
+            android:gravity="center"
+            android:text="费用清单"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="1600px"
+        android:layout_height="700px"
+        android:layout_centerInParent="true"
+        android:background="@drawable/bg_radius_transwhite"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20px"
+            android:layout_marginTop="50px"
+            android:layout_marginRight="20px"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.97"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="日期"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="项目编号"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.8"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="项目名称"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="数量"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="单位"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="单价"
+                android:textColor="#000000" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/table_frame_gray"
+                android:gravity="center"
+                android:text="金额"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <ListView
+            android:id="@+id/feelist"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginBottom="50px"
+            android:focusable="false" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="100px"
+        android:layout_alignParentBottom="true"
+        android:background="#cc000000">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="10px"
+                android:gravity="center"
+                android:text="开始时间"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/startTime"
+                android:layout_width="300px"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_margin="10px"
+                android:background="@drawable/button_selector_none"
+                android:gravity="center"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:gravity="center"
+                android:text="结束时间"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/endTime"
+                android:layout_width="300px"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_margin="10px"
+                android:background="@drawable/button_selector_none"
+                android:gravity="center"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/search"
+                android:layout_width="200px"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_margin="10px"
+                android:background="@drawable/button_selector_gray"
+                android:gravity="center"
+                android:text="查询"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/up"
+                android:layout_width="200px"
+                android:layout_height="match_parent"
+                android:layout_margin="10px"
+                android:background="@drawable/button_selector_gray"
+                android:nextFocusLeft="@+id/grid"
+                android:text="上一页"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/index"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="20px"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="/"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/all"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="20px"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/down"
+                android:layout_width="200px"
+                android:layout_height="match_parent"
+                android:layout_margin="10px"
+                android:background="@drawable/button_selector_gray"
+                android:nextFocusLeft="@+id/up"
+                android:text="下一页"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

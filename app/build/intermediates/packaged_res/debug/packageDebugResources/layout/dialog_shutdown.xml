@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="700px"
+    android:layout_height="500px"
+    android:background="@drawable/bg_radius_transwhite"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="200px"
+            android:layout_height="100px"
+            android:layout_margin="30px"
+            android:gravity="center"
+            android:text="温馨提示"
+            android:textColor="#000000"
+            android:textSize="50px" />
+
+        <TextView
+            android:id="@+id/remind"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="#000000"
+            android:textSize="50px" />
+    </LinearLayout>
+</RelativeLayout>

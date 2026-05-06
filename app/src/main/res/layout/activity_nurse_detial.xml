@@ -1,88 +1,101 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="horizontal"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+
     <RelativeLayout
         android:layout_width="wrap_content"
         android:layout_height="match_parent">
+
         <ImageView
             android:id="@+id/img"
             android:layout_width="820px"
             android:layout_height="match_parent" />
+
         <TextView
-            android:text="护士介绍"
-            android:textColor="#FFFFFF"
-            android:gravity="center"
-            android:background="@drawable/bg_radius_downright_right"
             android:layout_width="240px"
-            android:layout_height="100px" />
+            android:layout_height="100px"
+            android:background="@drawable/bg_radius_downright_right"
+            android:gravity="center"
+            android:text="护士介绍"
+            android:textColor="#FFFFFF" />
     </RelativeLayout>
 
     <LinearLayout
-        android:background="#cc46a8ba"
-        android:orientation="vertical"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:background="#cc46a8ba"
+        android:orientation="vertical">
+
         <LinearLayout
             android:layout_width="match_parent"
-            android:orientation="horizontal"
-            android:layout_height="100px">
+            android:layout_height="100px"
+            android:orientation="horizontal">
+
             <TextView
-                android:textColor="#FFFFFF"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="3"
+                android:gravity="center"
                 android:text="姓名"
-                android:layout_weight="3"
-                android:gravity="center"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:textColor="#FFFFFF" />
+
             <View
-                android:background="#FFFFFF"
                 android:layout_width="1px"
-                android:layout_height="match_parent"/>
+                android:layout_height="match_parent"
+                android:background="#FFFFFF" />
+
             <TextView
-                android:text="王小二"
-                android:textColor="#FFFFFF"
                 android:id="@+id/name"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:text="王小二"
+                android:textColor="#FFFFFF" />
 
         </LinearLayout>
+
         <View
-            android:background="#FFFFFF"
             android:layout_width="match_parent"
-            android:layout_height="1px"/>
+            android:layout_height="1px"
+            android:background="#FFFFFF" />
+
         <LinearLayout
             android:layout_width="match_parent"
-            android:orientation="horizontal"
-            android:layout_height="100px">
+            android:layout_height="100px"
+            android:orientation="horizontal">
+
             <TextView
-                android:textColor="#FFFFFF"
-                android:text="职称"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_weight="3"
                 android:gravity="center"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:text="职称"
+                android:textColor="#FFFFFF" />
+
             <View
-                android:background="#FFFFFF"
                 android:layout_width="1px"
-                android:layout_height="match_parent"/>
+                android:layout_height="match_parent"
+                android:background="#FFFFFF" />
+
             <TextView
-                android:text="主任医师，副教授"
-                android:textColor="#FFFFFF"
                 android:id="@+id/post"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:text="主任医师，副教授"
+                android:textColor="#FFFFFF" />
 
         </LinearLayout>
 
         <View
-            android:background="#FFFFFF"
             android:layout_width="match_parent"
-            android:layout_height="1px"/>
+            android:layout_height="1px"
+            android:background="#FFFFFF" />
+
         <TextView
             android:id="@+id/detial"
             android:layout_width="match_parent"

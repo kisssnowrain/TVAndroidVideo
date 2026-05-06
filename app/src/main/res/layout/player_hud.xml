@@ -4,29 +4,29 @@
     android:layout_width="800dp"
     android:layout_height="wrap_content"
     android:layout_alignParentBottom="true"
+    android:layout_marginLeft="@dimen/overlay_margin"
+    android:layout_marginRight="@dimen/overlay_margin"
+    android:layout_marginBottom="@dimen/overlay_margin"
     android:background="@drawable/rounded_corners"
     android:paddingTop="@dimen/overlay_padding_top"
     android:paddingBottom="@dimen/overlay_padding_bottom"
-    android:layout_marginBottom="@dimen/overlay_margin"
-    android:layout_marginRight="@dimen/overlay_margin"
-    android:layout_marginLeft="@dimen/overlay_margin"
-    android:visibility="invisible" >
+    android:visibility="invisible">
 
     <SeekBar
         android:id="@+id/player_overlay_seekbar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:focusable="true"
         android:maxHeight="@dimen/seekbar_height"
         android:minHeight="@dimen/seekbar_height"
         android:paddingLeft="@dimen/time_margin_sides"
-        android:paddingRight="@dimen/time_margin_sides"
         android:paddingTop="4dp"
+        android:paddingRight="@dimen/time_margin_sides"
         android:paddingBottom="4dp"
-        android:layout_alignParentTop="true"
         android:progressDrawable="@drawable/po_seekbar"
-        android:thumb="@drawable/seekbar_thumb"
         android:splitTrack="false"
-        android:focusable="true"/>
+        android:thumb="@drawable/seekbar_thumb" />
 
     <TextView
         android:id="@+id/player_overlay_time"
@@ -39,15 +39,15 @@
         android:gravity="left"
         android:textAppearance="@style/TextAppearance.AppCompat.SearchResult.Title"
         android:textColor="@color/orange500"
-        android:textSize="16sp"/>
+        android:textSize="16sp" />
 
     <TextView
         android:id="@+id/player_overlay_length"
         android:layout_width="66dp"
         android:layout_height="wrap_content"
         android:layout_below="@id/player_overlay_seekbar"
-        android:layout_alignParentRight="true"
         android:layout_alignRight="@+id/player_overlay_seekbar"
+        android:layout_alignParentRight="true"
         android:layout_marginRight="@dimen/time_margin_sides"
         android:gravity="right"
         android:text="--:--"
@@ -60,8 +60,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_below="@id/player_overlay_length"
-        android:layout_marginRight="@dimen/images_margin_sides"
-        android:layout_marginLeft="@dimen/images_margin_sides">
+        android:layout_marginLeft="@dimen/images_margin_sides"
+        android:layout_marginRight="@dimen/images_margin_sides">
 
         <ImageView
             android:layout_width="0dp"
@@ -93,9 +93,9 @@
             android:layout_weight="1"
             android:background="#00000000"
             android:clickable="true"
-            android:src="@drawable/ic_pause_circle"
+            android:focusable="true"
             android:scaleType="center"
-            android:focusable="true"/>
+            android:src="@drawable/ic_pause_circle" />
 
         <ImageView
             android:id="@+id/player_overlay_forward"
@@ -103,10 +103,10 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:clickable="true"
-            android:longClickable="true"
-            android:src="@drawable/ic_forward_circle"
-            android:scaleType="center"
             android:focusable="true"
+            android:longClickable="true"
+            android:scaleType="center"
+            android:src="@drawable/ic_forward_circle"
             android:visibility="gone" />
 
         <ImageView
@@ -114,10 +114,10 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:clickable="true"
-            android:longClickable="true"
-            android:src="@drawable/ic_playlist_next_circle"
-            android:scaleType="center"
             android:focusable="true"
+            android:longClickable="true"
+            android:scaleType="center"
+            android:src="@drawable/ic_playlist_next_circle"
             android:visibility="gone" />
     </LinearLayout>
 </RelativeLayout>

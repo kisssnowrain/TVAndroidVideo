@@ -1,48 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
     android:focusable="false"
-    android:layout_height="match_parent">
+    android:orientation="vertical">
+
     <RelativeLayout
         android:layout_width="wrap_content"
         android:layout_height="540px">
+
         <LinearLayout
-            android:layout_centerInParent="true"
             android:layout_width="wrap_content"
-            android:orientation="vertical"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:orientation="vertical">
+
             <ImageView
-                android:background="#FFFFFF"
-                android:layout_gravity="center_horizontal"
                 android:id="@+id/img"
                 android:layout_width="270px"
                 android:layout_height="270px"
-                android:gravity="center"/>
+                android:layout_gravity="center_horizontal"
+                android:background="#FFFFFF"
+                android:gravity="center" />
+
             <TextView
-                android:maxLines="1"
-                android:background="#cc000000"
-                android:textColor="#FFFFFF"
                 android:id="@+id/tex"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:gravity="center" />
-            <TextView
-                android:maxLines="1"
                 android:background="#cc000000"
-                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="#FFFFFF" />
+
+            <TextView
                 android:id="@+id/price"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:gravity="center" />
-            <TextView
-                android:maxLines="2"
                 android:background="#cc000000"
-                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="#FFFFFF" />
+
+            <TextView
                 android:id="@+id/remark"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:background="#cc000000"
                 android:gravity="center"
-                />
+                android:maxLines="2"
+                android:textColor="#FFFFFF" />
         </LinearLayout>
     </RelativeLayout>
 </LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="700px"
+    android:layout_height="500px"
+    android:background="@drawable/bg_radius_transwhite"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20px"
+        android:gravity="center"
+        android:text="请输入密码"
+        android:textColor="#000000"
+        android:textSize="50px" />
+
+    <EditText
+        android:id="@+id/pswd"
+        android:layout_width="match_parent"
+        android:layout_height="100px"
+        android:layout_margin="20px"
+        android:background="@drawable/edit_selector"
+        android:imeOptions="actionDone"
+        android:inputType="textPassword" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/ok"
+            android:layout_width="300px"
+            android:layout_height="100px"
+            android:layout_margin="20px"
+            android:background="@drawable/button_selector_gray"
+            android:nextFocusRight="@+id/cancel"
+            android:text="确认"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/cancel"
+            android:layout_width="300px"
+            android:layout_height="100px"
+            android:layout_margin="20px"
+            android:background="@drawable/button_selector_gray"
+            android:nextFocusLeft="@+id/ok"
+            android:text="取消"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</LinearLayout>

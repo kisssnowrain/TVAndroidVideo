@@ -1,0 +1,526 @@
+[
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_forward_circle_pressed_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_forward_circle_pressed_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_doctors_select.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_doctors_select.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_player.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_player.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_check.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/check.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/anim_loading_animation.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/anim/loading_animation.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_player_hud.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/player_hud.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_start.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_start.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_server.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_server.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_playlist_previous_circle_pressed_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_playlist_previous_circle_pressed_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_persional.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_persional.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_table_frame_gray.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/table_frame_gray.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_doctors_select.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_doctors_select.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_playlist_previous_circle_normal_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_playlist_previous_circle_normal_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_time_edit.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_time_edit.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_exam_intro.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_exam_intro.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_hospital_detial.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_hospital_detial.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_video_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_video_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_in_hospital.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_in_hospital.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_play_circle.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_play_circle.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_settings.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_feedback.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/feedback.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_seekbar_thumb_pressed.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_seekbar_thumb_pressed.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_settings.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/settings.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_playlist_previous_circle.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_playlist_previous_circle.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_inhospital.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/inhospital.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_play_circle_disable_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_play_circle_disable_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_forward_circle_disable_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_forward_circle_disable_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_uncheck.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/uncheck.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_arror_down_noselect.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/arror_down_noselect.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_seekbar_thumb_normal.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_seekbar_thumb_normal.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_arror_down_select.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/arror_down_select.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_weather_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_weather_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_tv_loading.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_tv_loading.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_img_error.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/img_error.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_rewind_circle.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_rewind_circle.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_playlist_next_circle_pressed_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_playlist_next_circle_pressed_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_start_bg.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/start_bg.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_load_ing.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/load_ing.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_video_select.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_video_select.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_inhospital_bg.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/inhospital_bg.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_rent_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_rent_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_button_selector_none.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/button_selector_none.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_home_page.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_home_page.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_bg_radius_transgreen.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/bg_radius_transgreen.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_policy.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/policy.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_bg_radius_five_white.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/bg_radius_five_white.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_complain_select.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_complain_select.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_video_list_length_bg.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/video_list_length_bg.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_right_detial.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_right_detial.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_complain.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_complain.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_in_hospital.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_in_hospital.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_timebutton_selector_down.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/timebutton_selector_down.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_rent.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/rent.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_rent.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_rent.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_button_selector.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/button_selector.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_play_circle_pressed_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_play_circle_pressed_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_forward_circle.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_forward_circle.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_server.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/server.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_in_hospital_detial.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_in_hospital_detial.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_price.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_price.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_teach.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/teach.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_pause_circle_pressed_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_pause_circle_pressed_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_advice_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_advice_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_nurse_detial.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_nurse_detial.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_policy_bg.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/policy_bg.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_timebutton_selector_up.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/timebutton_selector_up.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_forward_circle_normal_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_forward_circle_normal_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_rewind_circle_disable_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_rewind_circle_disable_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_weather.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_weather.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_rent_grid.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_rent_grid.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_price.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/price.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_home.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_exams.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/exams.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_button_selector_gray.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/button_selector_gray.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_nurses_select.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_nurses_select.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_playlist_next_circle.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_playlist_next_circle.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/xml_backup_rules.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_main_bg.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/main_bg.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_arror_up_select.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/arror_up_select.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_playlist_next_circle_normal_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_playlist_next_circle_normal_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/mipmap_icon.png.flat",
+        "source": "com.example.myapplication.app-main-13:/mipmap/icon.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_meal_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_meal_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_loading.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/loading.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_price_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_price_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_test.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_test.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_advice.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/advice.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_tvplayer.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_tvplayer.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_bg_radius_transwhite.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/bg_radius_transwhite.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_remind.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_remind.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_video_grid.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_video_grid.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_edit_selector.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/edit_selector.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_satisfaction_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_satisfaction_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_satisfaction.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_satisfaction.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_right_bg.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/right_bg.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_arror_up_noselect.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/arror_up_noselect.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_rewind_circle_normal_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_rewind_circle_normal_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_rewind_circle_pressed_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_rewind_circle_pressed_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_personal.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/personal.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_fee_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_fee_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_fee.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/fee.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_policy_detial.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_policy_detial.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_setting_pswd.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_setting_pswd.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_hosipital.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/hosipital.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_tv.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/tv.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_order_meal.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_order_meal.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_choice.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_choice.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_advice.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_advice.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_meal.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/meal.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_shutdown.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_shutdown.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_fee.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_fee.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_tv_list.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_tv_list.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_hospitalserve.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/hospitalserve.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_rounded_corners.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/rounded_corners.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_activity_doctor_detial.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/activity_doctor_detial.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_radiobutton_selector.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/radiobutton_selector.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_loading.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_loading.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_play_circle_normal_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_play_circle_normal_o.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-mdpi_weather.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-mdpi/weather.png"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_meal_grid.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_meal_grid.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_po_seekbar.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/po_seekbar.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_alert_nowifi.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_alert_nowifi.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_pause_circle.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_pause_circle.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_validate.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_validate.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_item_complain_grid.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/item_complain_grid.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable_bg_radius_downright_right.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable/bg_radius_downright_right.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_seekbar_thumb.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/seekbar_thumb.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/layout_dialog_time_select.xml.flat",
+        "source": "com.example.myapplication.app-main-13:/layout/dialog_time_select.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-11:/drawable-hdpi_ic_pause_circle_normal_o.png.flat",
+        "source": "com.example.myapplication.app-main-13:/drawable-hdpi/ic_pause_circle_normal_o.png"
+    }
+]
